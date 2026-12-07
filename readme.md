@@ -26,9 +26,9 @@ But feel free to grab it from the release page and have a go at it if you unders
 
 # Installation
 
-This mod was written for [ScriptHookRDR2 V2](https://www.nexusmods.com/reddeadredemption2/mods/1472). [Here is a guide on how to set up your game to run mods using ScriptHookRDR2 V2](https://steamcommunity.com/sharedfiles/filedetails/?id=3415519392). You only need to do steps **Script Hook** and **ASI Loader** for this mod. Lenny's Mod Loader and anythign after is not required. 
+This mod was written for [ScriptHookRDR2 V2](https://www.nexusmods.com/reddeadredemption2/mods/1472). [Here is a guide on how to set up your game to run mods using ScriptHookRDR2 V2](https://steamcommunity.com/sharedfiles/filedetails/?id=3415519392). You only need to do steps **Script Hook** and **ASI Loader** for this mod. Lenny's Mod Loader and anything after is not required. 
 
-After Scripthook is configured just drop the `HorsePunching.asi` from the [latest release](https://github.com/PolkaCowboy/wboy/Polka-Survival-v2/releases) into the game root. Congrats. Now go punch some horses.
+After Scripthook is configured just extract the contents of the .zip file ` from the [latest release](https://github.com/PolkaCowboy/wboy/Polka-Survival-v2/releases) into the game root.
 
 # What does it do? (Long version)
 
